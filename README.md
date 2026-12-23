@@ -1,10 +1,10 @@
-# THOXed · Quiet Precision
+# THOX industrial design research
 
-**Private AI on hardware you own.** We use this fork to carry a small set of tested interaction behaviors from Porsche Design System v4 into THOX Experience Fabric (TXF). THOX retains its own visual language, device standards and consent rules.
+**Research only.** THOX uses Porsche as a reference for industrial design and quiet luxury. We use Focus, Tension and Purpose to [study physical prototypes](thox/README.md).
 
-[Start with the THOX implementation](thox/README.md) · [Why we changed direction](thox/docs/decision.md) · [Tests and adoption](thox/docs/review.md) · [Credits and source pins](thox/docs/provenance.md)
+THOX Experience Fabric (TXF) 5.1 governs THOX software. This fork supplies no THOX software, assets or release approvals. The THOXed integration and website sync are retired. The build and release instructions below belong to the upstream project.
 
-Use only the **thox/** directory for this integration. It runs independently of the upstream build. The inherited workspace and its instructions below are retained for source history and maintenance. They are outside the THOX distribution. Porsche design assets have [separate license terms](LICENSE.md).
+[Historical sources and credits](thox/docs/provenance.md) · [Upstream license and asset terms](LICENSE.md) · [Third-party notices](OSS_NOTICE)
 
 Credit to Dr. Ing. h.c. F. Porsche AG and contributors. [Porsche Design System v4](https://designsystem.porsche.com/v4/) · [Original repository](https://github.com/porsche-design-system/porsche-design-system). Independent work. No affiliation or endorsement is implied.
 

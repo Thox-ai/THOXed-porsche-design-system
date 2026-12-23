@@ -1,32 +1,15 @@
-# THOXed · 1.0.0
+# Quiet luxury in a physical prototype
 
-**Can I check a file here without sending anyone a copy?** A person should be able to answer that before choosing a button. This is why we maintain a small adaptation in this fork. [See the standard](https://www.thox.ai/txf#standard) · [Try the example](https://www.thox.ai/txf#trust) · [Read the decision](docs/decision.md) · [Run the checks](#reproduce).
+Porsche’s [Focus, Tension and Purpose](https://newsroom.porsche.com/en/2025/company/porsche-design-identity-strategy-911-turbo-s-40505.html) inform these THOX research questions. Try them with a working sample on a desk.
 
-## What to use
+- **Focus.** Hand someone the cable. Where do they look first, and can they find the port without turning the device over?
+- **Tension.** Can a fingertip distinguish the control from the surrounding surface while the enclosure still looks calm at rest?
+- **Purpose.** Remove a ridge or change a finish. What happens to grip, orientation and ease of cleaning?
 
-The integration unit is this directory. Everything above it belongs to the inherited Porsche workspace unless explicitly labeled. The upstream website, fonts, styles, marks, token packages, distribution scripts and content delivery network have no role in a THOX build. Keep the root license intact. We do not publish a Porsche package or an alternative TXF compiler.
+Record the hardware revision, what people did and where they hesitated. A rendering can show a seam. It cannot tell us how the seam feels.
 
-| File | Responsibility | Consumer |
-| --- | --- | --- |
-| [interaction.ts](src/interaction.ts) | Tab movement and descriptive relationships | The THOX gallery and permission buttons |
-| [walkthrough.ts](src/walkthrough.ts) | Pure simulator for three destinations, interruption, retry and reset | The TXF interactive example |
-| [Review guide](docs/review.md) | What product, brand and engineering owners check | Design critique and pull request |
-| [Provenance](docs/provenance.md) | Attribution, pin, differences and update process | Maintainer renewing the source pin |
-| [NOTICE](NOTICE) and [LICENSE](LICENSE) | Required attribution and Apache 2.0 terms for this source layer | Shipped together with each copy |
+## Scope
 
-## Reproduce
-
-From this checkout, Node 22.18+ or 24 runs the tests without network access or installation.
-
-```sh
-node --test thox/tests/*.test.mjs
-node thox/verify.mjs
-# Optional. Provide the root of a THOX website checkout.
-node thox/verify.mjs /path/to/website
-```
-
-Use the website adapter as the reference. Copy exactly the two files in src into src/lib/txf in the website. Concatenate NOTICE then LICENSE into public/licenses/thoxed.txt. Run the consumer verifier, type checks, browser tests and the release process there. The module is independent of CSS and React. Keep the input language, UI tokens, consent conditions and evidence requirements under TXF ownership. Never use this simulator as a permission service.
-
-The public links refer to the receiving site. A source merge alone cannot establish which build serves them. Inspect the deployment before claiming delivery.
+THOX Experience Fabric (TXF) 5.1 governs software. THOX retains its colors, tokens and interaction decisions. Keep this research outside product builds and release checks. The [historical record](docs/provenance.md) preserves credit for the retired experiment.
 
 Your AI. Your Data. Your Rules.™
