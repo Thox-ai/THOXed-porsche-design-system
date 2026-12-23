@@ -8,9 +8,9 @@ Porsche's components, wrappers, tokens, fonts, icons, marks and layouts stay out
 
 ## Learned: the object
 
-Each line on the left is what Porsche's own designers have said in public. Each line on the right is a THOX rule that existed or was added, and how a THOX part can fail it.
+Each line on the left is what Porsche's own designers have said in public. The middle column is what THOX does with it, with the existing hardware rule it leans on (THOX-HDF-001, H1 to H10). Two steps are proposals and not yet rules: holding a gray block before detail starts, and approving a finish only on a real sample.
 
-| Studied | THOX rule | A THOX part fails when |
+| Studied | What THOX does | A THOX part fails when |
 |---|---|---|
 | Design chief Michael Mauer puts proportion ahead of everything else and settles it before working on brand features. [1] | Freeze the outside size, grip and seam line before drawing any detail (H2, H3). | Detail work starts before a plain gray block has been held and signed off. |
 | He counts only four or five brand features, redrawn for each model and never copied. [1] | Five THOX cues stay. How each device carries them may change. | A device needs its logo to be placed in the family. |
