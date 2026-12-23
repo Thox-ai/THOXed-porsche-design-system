@@ -8,6 +8,10 @@ Porsche’s [Focus, Tension and Purpose](https://newsroom.porsche.com/en/2025/co
 
 Record the hardware revision, what people did and where they hesitated. A rendering can show a seam. It cannot tell us how the seam feels.
 
+## What was studied
+
+[The industrial study](docs/industrial-study.md) lists seven ideas from Porsche's designers, each with its source, the THOX hardware rule it informs and how a THOX part fails it. It ends with five ways to measure quiet luxury by hand, eye and ear. No THOX part has been measured yet.
+
 ## Scope
 
 THOX Experience Fabric (TXF) 5.1 governs software. THOX retains its colors, tokens and interaction decisions. Keep this research outside product builds and release checks. The [historical record](docs/provenance.md) preserves credit for the retired experiment.
