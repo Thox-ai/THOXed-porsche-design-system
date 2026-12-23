@@ -1,0 +1,10 @@
+THOXed interaction examples 1.0.0
+Copyright (c) 2026 THOX.ai LLC
+
+Portions derived from Porsche Design System v4.12.0
+Copyright (c) 2022 Dr. Ing. h.c. F. Porsche AG
+https://github.com/porsche-design-system/porsche-design-system/tree/58e5a81815561f7803cab654a21eb8b748f1fdce
+Licensed under the Apache License, Version 2.0. The full terms accompany this notice.
+THOX modified the index and ARIA utilities in interaction.ts on 23 December 2026.
+The demo state machine in walkthrough.ts is an independent THOX implementation.
+No Porsche-specific design assets are included in these extracts. No affiliation or endorsement is implied.
